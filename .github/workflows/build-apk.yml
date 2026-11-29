@@ -28,9 +28,9 @@ jobs:
 
       - name: Extraer proyecto
         run: 
-         unzip -q 
-   "LiquidGlassPremium_AndroidStudio-2 
-   (1).zip"
+         unzip -q
+         "LiquidGlassPremium_AndroidStudio-2
+         (1).zip 
 
       - name: Compilar APK
         working-directory: LiquidGlassAPK
