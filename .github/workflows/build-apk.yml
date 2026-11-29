@@ -27,7 +27,7 @@ jobs:
           gradle-version: '8.13'
 
       - name: Extraer proyecto
-        run: 
+        run: |
          unzip -q
          "LiquidGlassPremium_AndroidStudio-2
          (1).zip 
