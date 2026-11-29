@@ -30,7 +30,7 @@ jobs:
         run: |
          unzip -q
          "LiquidGlassPremium_AndroidStudio-2
-         (1).zip 
+         (1).zip" 
 
       - name: Compilar APK
         working-directory: LiquidGlassAPK
